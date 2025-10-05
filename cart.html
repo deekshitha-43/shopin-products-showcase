@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopIN Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Your Cart</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html"> Products</a></li>
+        <li>🛒 Cart <span id="cart-count">0</span></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="cart-section">
+      <h2>Items in Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <p>Total: $<span id="cart-total">0</span></p>
+      <button onclick="clearCart()">Clear Cart</button>
+      <button onclick="checkout()">Proceed to Checkout</button>
+    </section>
+    </main>
+    <div> 
+      <h3>share your happiness with us🛍️</h3>
+      <input type="text" id="review-1" placeholder="happy shopping"> 
+      <button onclick="addReview(1)">Submit</button>
+       <ul id="reviews-1"></ul> </div>
+
+  <footer>
+    <p>&copy; 2025 My Store. All rights reserved.</p>
+  </footer>
+
+  <script src="cart.count.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>
+
